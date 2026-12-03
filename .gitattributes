@@ -1,0 +1,2 @@
+# Zeilenenden: im Repo immer LF, damit Windows und Linux denselben Stand sehen.
+* text=auto eol=lf
