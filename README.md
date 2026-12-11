@@ -4,7 +4,7 @@
 
 ### Selbst betrieben ist besser gebaut.
 
-Infynix · Hosting auf eigener Hardware
+<sub>Infynix · Hosting auf eigener Hardware</sub>
 
 </div>
 
@@ -12,9 +12,7 @@ Infynix · Hosting auf eigener Hardware
 
 <div align="center">
 
-**Womit ich arbeite**
-
-<img src="https://skillicons.dev/icons?i=linux,debian,docker,nginx,cloudflare,bash,python,ts,react,nodejs,fastapi,mysql,sqlite,git,githubactions,vscode&theme=dark" alt="Werkzeuge" />
+<img src="https://skillicons.dev/icons?i=linux,debian,docker,caddy,cloudflare,bash,python,ts,react,nodejs,fastapi,mysql,sqlite,git,githubactions,vscode&theme=dark" alt="Werkzeuge" />
 
 </div>
 
@@ -22,8 +20,22 @@ Infynix · Hosting auf eigener Hardware
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Zarroc05&show_icons=true&hide_title=true&hide_border=true&bg_color=00000000&icon_color=c2410c&title_color=c2410c&text_color=9ca3af&count_private=false" alt="GitHub-Statistik" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zarroc05&layout=compact&hide_border=true&bg_color=00000000&title_color=c2410c&text_color=9ca3af&langs_count=6" alt="Sprachen" height="150" />
+![Linux](https://img.shields.io/badge/Linux-1a1a1a?style=flat&logo=linux&logoColor=FCC624)
+![Proxmox](https://img.shields.io/badge/Proxmox-1a1a1a?style=flat&logo=proxmox&logoColor=E57000)
+![Docker](https://img.shields.io/badge/Docker-1a1a1a?style=flat&logo=docker&logoColor=2496ED)
+![Python](https://img.shields.io/badge/Python-1a1a1a?style=flat&logo=python&logoColor=3776AB)
+![TypeScript](https://img.shields.io/badge/TypeScript-1a1a1a?style=flat&logo=typescript&logoColor=3178C6)
+![React](https://img.shields.io/badge/React-1a1a1a?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-1a1a1a?style=flat&logo=nodedotjs&logoColor=339933)
+![FastAPI](https://img.shields.io/badge/FastAPI-1a1a1a?style=flat&logo=fastapi&logoColor=009688)
+
+</div>
+
+<br />
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Zarroc05&label=Besuche&color=c2410c&style=for-the-badge" alt="Besuche" />
 
 </div>
 
@@ -33,10 +45,8 @@ Infynix · Hosting auf eigener Hardware
 
 <a href="https://infynix.de"><img src="https://img.shields.io/badge/infynix.de-c2410c?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="infynix.de" /></a>
 
-</div>
+<br /><br />
 
-<br />
-
-<div align="center">
 <sub>Die meisten meiner Projekte sind privat. Sie laufen auf meinen eigenen Servern und halten ihre Daten selbst.</sub>
+
 </div>
