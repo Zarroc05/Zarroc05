@@ -1,11 +1,11 @@
 <div align="center">
 
-### Luca Leon Schreur
+### Zarroc
 
 Selbstgehostete Infrastruktur, Automatisierung und eigene Werkzeuge — meistens
 dann, wenn es für das Problem noch kein fertiges Tool gibt.
 
-<sub>Gründer und Inhaber von <a href="https://infynix.de">Infynix</a> · Hosting aus dem eigenen Rack</sub>
+<sub>Betreibt <a href="https://infynix.de">Infynix</a> · Hosting aus dem eigenen Rack</sub>
 
 </div>
 
